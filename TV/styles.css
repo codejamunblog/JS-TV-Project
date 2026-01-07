@@ -1,0 +1,145 @@
+body {
+  margin: 0;
+  font-family: "Poppins", system-ui, Arial;
+  background: linear-gradient(135deg, #ffdd57, #ff9cf3, #8cffda);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#brand {
+  /* 1. Fix position to screen (Watermark effect) */
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 1000;
+  margin: 0;
+
+  /* 2. Jamun Dark Gradient (Deep Purple to Dark Red) */
+  background: linear-gradient(to right, #240b36, #c31432);
+
+  /* 3. Text Clipping */
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  /* 4. Text Styles */
+  color: transparent;
+  font-weight: 900;
+  font-size: 40px;
+  letter-spacing: 1px;
+
+  /* Optional: Add a slight shadow to pop against the background */
+  filter: drop-shadow(2px 2px 0px rgba(0, 0, 0, 0.1));
+}
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+}
+
+/* ==== TV ==== */
+.tv-wrapper {
+  padding: 25px;
+  border: 8px solid #000;
+  background: #fafafa;
+  border-radius: 25px;
+  box-shadow: 10px 10px 0 #000;
+}
+
+.tv-body {
+  background: #111;
+  padding: 20px;
+  border-radius: 20px;
+  border: 6px solid #000;
+  width: 600px;
+  box-shadow: 8px 8px 0 #000 inset;
+}
+
+.tv-screen {
+  background: #000;
+  height: 340px;
+  border: 6px solid #000;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0f0;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.tv-stand {
+  width: 180px;
+  height: 18px;
+  background: #222;
+  border: 5px solid #000;
+  border-radius: 12px;
+  margin: 18px auto 0;
+  box-shadow: 6px 6px 0 #000;
+}
+
+.channel-display {
+  margin-bottom: 10px;
+  width: fit-content;
+  background: #fffc60;
+  border: 4px solid #000;
+  padding: 8px 14px;
+  border-radius: 10px;
+  box-shadow: 4px 4px 0 #000;
+  font-weight: 900;
+}
+
+video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none;
+}
+
+/* ==== Remote ==== */
+.remote {
+  width: 260px;
+  background: #ffe4ef;
+  border: 8px solid #000;
+  border-radius: 30px;
+  padding: 22px;
+  box-shadow: 10px 10px 0 #000;
+  display: grid;
+  gap: 16px;
+}
+
+.remote h3 {
+  margin: 0;
+  text-align: center;
+  font-weight: 900;
+}
+
+button {
+  border: 4px solid #000;
+  background: #fff;
+  padding: 10px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 #000;
+  transition: transform 0.1s;
+}
+
+button:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #000;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
