@@ -8,27 +8,27 @@ body {
   justify-content: center;
 }
 #brand {
-  /* 1. Fix position to screen (Watermark effect) */
+  
   position: fixed;
   bottom: 20px;
   right: 30px;
   z-index: 1000;
   margin: 0;
 
-  /* 2. Jamun Dark Gradient (Deep Purple to Dark Red) */
+
   background: linear-gradient(to right, #240b36, #c31432);
 
-  /* 3. Text Clipping */
+
   -webkit-background-clip: text;
   background-clip: text;
 
-  /* 4. Text Styles */
+ 
   color: transparent;
   font-weight: 900;
   font-size: 40px;
   letter-spacing: 1px;
 
-  /* Optional: Add a slight shadow to pop against the background */
+ 
   filter: drop-shadow(2px 2px 0px rgba(0, 0, 0, 0.1));
 }
 .wrapper {
@@ -143,3 +143,4 @@ button:active {
   grid-template-columns: repeat(3, 1fr);
   gap: 10px;
 }
+
